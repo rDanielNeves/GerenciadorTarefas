@@ -1,0 +1,59 @@
+# 📋 Task Manager (Java)
+
+Aplicação simples de linha de comando para gerenciamento de tarefas, desenvolvida em Java com foco na prática de conceitos fundamentais de programação orientada a objetos.
+
+---
+
+## 🚀 Funcionalidades
+
+* Criação de tarefas
+* Listagem de tarefas
+* Marcação de tarefas como concluídas
+* Remoção de tarefas
+
+---
+
+## 🧠 Motivação
+
+Este projeto foi desenvolvido com o objetivo de consolidar conhecimentos básicos em Java, especialmente:
+
+* Estruturação de classes e objetos
+* Manipulação de coleções com `ArrayList`
+* Controle de fluxo (loops e condicionais)
+* Separação de responsabilidades no código
+
+Além disso, busquei organizar o projeto de forma simples, mas próxima de um cenário real.
+
+---
+
+## 🛠️ Tecnologias
+
+* Java
+* Programação Orientada a Objetos (POO)
+
+---
+
+## 📂 Estrutura do Projeto
+
+```id="8h2m2k"
+src/
+ ├── Main.java          // Ponto de entrada da aplicação
+ ├── Tarefa.java        // Representação da entidade Tarefa
+ └── Gerenciador.java   // Regras de negócio
+```
+
+---
+
+## 🔍 Possíveis melhorias
+
+* Persistência de dados (salvar tarefas em arquivo ou banco)
+* Interface gráfica (JavaFX)
+* Refatoração para padrão MVC
+* Criação de testes automatizados
+
+---
+
+## 👨‍💻 Autor
+
+Daniel Neves
+Estudante de Ciência da Computação
